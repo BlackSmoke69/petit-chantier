@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Petit Chantier</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Petit Chantier">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="vue"></canvas>
+
+<div id="hud">
+  <div id="haut">
+    <button id="chef" aria-label="Réécouter la consigne"><svg viewBox="0 0 100 100"><path d="M12 66a38 38 0 0 1 24-35v22h7V27h14v26h7V31a38 38 0 0 1 24 35zM6 71h88v10H6z"/></svg><i><svg viewBox="0 0 100 100"><path d="M10 36h20l26-22v72L30 64H10z"/><path class="o" d="M68 34q14 16 0 32M80 22q26 28 0 56"/></svg></i></button>
+    <ol id="etapes" aria-label="Étapes de la mission">
+    </ol>
+    <div id="tresors" aria-label="Trésors trouvés"></div>
+    <button id="son" aria-label="Couper le son"><svg viewBox="0 0 100 100"><path d="M10 36h20l26-22v72L30 64H10z"/><path class="o" d="M68 34q14 16 0 32M80 22q26 28 0 56"/><path class="x" d="M14 88L88 14"/></svg></button>
+  </div>
+  <div id="engins">
+    <button data-v="pelle" aria-label="Pelleteuse"><img data-pic="pelle" alt=""></button>
+    <button data-v="camion" aria-label="Camion"><img data-pic="camion" alt=""><span id="jauge"></span></button>
+    <button data-v="rouleau" aria-label="Rouleau"><img data-pic="rouleau" alt=""></button>
+  </div>
+  <div id="manche" aria-label="Conduire"><svg viewBox="0 0 100 100"><path d="M50 7l7 9H43zM50 93l7-9H43zM7 50l9-7v14zM93 50l-9-7v14z"/></svg><div id="pommeau"></div></div>
+  <button id="klaxon" aria-label="Klaxon"><svg viewBox="0 0 100 100"><path d="M8 40h16l48-24v66L46 69v17H30V62H8z"/><path class="o" d="M82 36q10 13 0 27"/></svg></button>
+  <button id="action" data-mode="creuser" aria-label="Action">
+    <svg class="creuser" viewBox="0 0 100 100"><path class="t" d="M6 74h22q22 24 44 0h22v20H6z"/><path d="M50 62L28 38h13V10h18v28h13z"/></svg>
+    <svg class="verser" viewBox="0 0 100 100"><path d="M16 12h52l16 26H30z"/><circle class="t" cx="62" cy="50" r="6"/><circle class="t" cx="76" cy="58" r="5"/><circle class="t" cx="64" cy="68" r="5"/><path class="t" d="M40 94q28-34 56 0z"/></svg>
+    <svg class="benne" viewBox="0 0 100 100"><path d="M60 62h30V44H74zM18 34L62 8l8 16-46 28z"/><circle cx="38" cy="74" r="9"/><circle cx="76" cy="74" r="9"/><path d="M26 60h66v8H26z"/><path class="t" d="M2 92q12-34 24 0z"/></svg>
+  </button>
+</div>
+
+<div id="trouvaille"></div>
+<div id="etoile"><img data-pic="bus" alt=""><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/><path d="M26 52l17 17 32-36"/></svg></div>
+
+<div id="accueil">
+  <h1>Petit Chantier</h1>
+  <button id="jouer" aria-label="Jouer"><svg viewBox="0 0 100 100"><path d="M34 22L80 50 34 78z"/></svg></button>
+  <p id="attente">Je prépare le chantier…</p>
+  <div id="panne">Le jeu n'a pas pu démarrer sur cet appareil.<div id="detail"></div></div>
+  <button id="neuf">Parents : appui long pour tout recommencer</button>
+</div>
+<script src="jeu.js"></script>
+</body>
+</html>
