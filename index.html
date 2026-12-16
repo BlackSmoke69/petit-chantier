@@ -29,13 +29,24 @@
     <button data-v="pelle" aria-label="Pelleteuse"><img data-pic="pelle" alt=""></button>
     <button data-v="camion" aria-label="Camion"><img data-pic="camion" alt=""><span id="jauge"></span></button>
     <button data-v="rouleau" aria-label="Rouleau"><img data-pic="rouleau" alt=""></button>
+    <button data-v="toupie" aria-label="Toupie à béton"><img data-pic="toupie" alt=""></button>
+    <button data-v="grue" aria-label="Grue"><img data-pic="grue" alt=""></button>
   </div>
   <div id="manche" aria-label="Conduire"><svg viewBox="0 0 100 100"><path d="M50 7l7 9H43zM50 93l7-9H43zM7 50l9-7v14zM93 50l-9-7v14z"/></svg><div id="pommeau"></div></div>
   <button id="klaxon" aria-label="Klaxon"><svg viewBox="0 0 100 100"><path d="M8 40h16l48-24v66L46 69v17H30V62H8z"/><path class="o" d="M82 36q10 13 0 27"/></svg></button>
+  <button id="plan" aria-label="Construire"><svg viewBox="0 0 100 100"><path d="M28 12h34c12 0 20 7 24 18-8-5-14-6-22-5v11H40V26H28z"/><path class="m" d="M43 40h18v46a9 9 0 0 1-18 0z"/></svg></button>
+  <div id="outil"><canvas width="128" height="128"></canvas><button id="tourne" aria-label="Tourner"><svg viewBox="0 0 100 100"><path class="o" d="M78 62a31 31 0 1 1-3-27"/><path d="M84 14v28H56z"/></svg></button><button id="non" aria-label="Annuler"><svg viewBox="0 0 100 100"><path class="o" d="M24 24l52 52M76 24L24 76"/></svg></button><button id="oui" aria-label="Valider"><svg viewBox="0 0 100 100"><path class="o" d="M18 54l22 22 42-48"/></svg></button></div>
   <button id="action" data-mode="creuser" aria-label="Action">
     <svg class="creuser" viewBox="0 0 100 100"><path class="t" d="M6 74h22q22 24 44 0h22v20H6z"/><path d="M50 62L28 38h13V10h18v28h13z"/></svg>
     <svg class="verser" viewBox="0 0 100 100"><path d="M16 12h52l16 26H30z"/><circle class="t" cx="62" cy="50" r="6"/><circle class="t" cx="76" cy="58" r="5"/><circle class="t" cx="64" cy="68" r="5"/><path class="t" d="M40 94q28-34 56 0z"/></svg>
     <svg class="benne" viewBox="0 0 100 100"><path d="M60 62h30V44H74zM18 34L62 8l8 16-46 28z"/><circle cx="38" cy="74" r="9"/><circle cx="76" cy="74" r="9"/><path d="M26 60h66v8H26z"/><path class="t" d="M2 92q12-34 24 0z"/></svg>
+    <svg class="route" viewBox="0 0 100 100"><path d="M36 8h28l26 84H10z"/><path class="t" d="M47 14h6l1 14h-8zM45 38h10l1 18H44zM43 66h14l2 22H41z"/></svg>
+    <svg class="finir" viewBox="0 0 100 100"><path d="M24 24h52v52H24z"/></svg>
+    <svg class="beton" viewBox="0 0 100 100"><path d="M18 14l40-6 26 18-8 26-38 6-24-16z"/><path class="t" d="M34 60l10-2 4 18h-8zM14 94q26-28 60 0z"/></svg>
+    <svg class="grue" viewBox="0 0 100 100"><path d="M46 0h8v16h-8zM30 14h40v24H30z"/><path class="c" d="M50 38v16a17 17 0 1 1-17 17"/></svg>
+    <svg class="poser" viewBox="0 0 100 100"><path d="M46 2h8v16h-8zM24 18h52v30H24zM50 80L32 58h11v-6h14v6h11z"/><path class="t" d="M8 84h84v10H8z"/></svg>
+    <svg class="boule" viewBox="0 0 100 100"><path d="M20 2l6-2 22 34-7 4z"/><circle cx="56" cy="60" r="30"/><path class="t" d="M88 28l8-12-2 16zM90 60l10 2-10 5zM26 88l-10 8 4-14z"/></svg>
+    <svg class="eau" viewBox="0 0 100 100"><path class="t" d="M4 62h20q26 36 52 0h20v34H4z"/><path d="M50 6q24 30 24 44a24 24 0 0 1-48 0q0-14 24-44z"/></svg>
   </button>
 </div>
 
@@ -46,13 +57,15 @@
   <button data-c="port" aria-label="Le port"><img data-pic="port" alt=""></button><button data-c="cabanes" aria-label="Les cabanes de plage"><img data-pic="cabanes" alt=""></button><button data-c="pirates" aria-label="Le repaire de pirates"><img data-pic="pirates" alt=""></button>
 </div></div>
 
+<div id="menu"><div></div><button id="ferme" aria-label="Fermer"><svg viewBox="0 0 100 100"><path d="M24 24l52 52M76 24L24 76"/></svg></button></div>
+
 <div id="accueil">
   <h1>Petit Chantier</h1>
   <button id="jouer" aria-label="Jouer"><svg viewBox="0 0 100 100"><path d="M34 22L80 50 34 78z"/></svg></button>
   <p id="attente">Je prépare le chantier…</p>
   <div id="panne">Le jeu n'a pas pu démarrer sur cet appareil.<div id="detail"></div></div>
   <button id="neuf">Parents : appui long pour tout recommencer</button>
-  <small id="version">version 8</small>
+  <small id="version">version 9</small>
 </div>
 <script src="jeu.js"></script>
 </body>
