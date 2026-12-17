@@ -1,4 +1,2 @@
 Petit Chantier
 Moteur 3D : Three.js (licence MIT, voir THREE-LICENSE.txt).
-Voix : voix de synthèse faites avec Chatterbox Multilingual (Resemble AI, licence MIT), à partir de voix de référence
-Piper « siwis » (CC BY 4.0) et « upmc / pierre » (CC BY-SA 4.0).

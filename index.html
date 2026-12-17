@@ -19,12 +19,15 @@
 
 <div id="hud">
   <div id="haut">
-    <button id="chef" aria-label="Réécouter la consigne"><svg viewBox="0 0 100 100"><path d="M12 66a38 38 0 0 1 24-35v22h7V27h14v26h7V31a38 38 0 0 1 24 35zM6 71h88v10H6z"/></svg><i><svg viewBox="0 0 100 100"><path d="M10 36h20l26-22v72L30 64H10z"/><path class="o" d="M68 34q14 16 0 32M80 22q26 28 0 56"/></svg></i></button>
+    <button id="chef" aria-label="Accueil"><svg viewBox="0 0 100 100"><path d="M50 12L8 48h12v38h22V60h16v26h22V48h12z"/></svg></button>
+    <button id="laisse" aria-label="Laisser ce travail"><svg viewBox="0 0 100 100"><path class="o" d="M26 26l48 48M74 26L26 74"/></svg></button>
     <ol id="etapes" aria-label="Étapes de la mission">
     </ol>
-    <div id="tresors" aria-label="Trésors trouvés"></div>
+    <div id="cartes" aria-label="Travaux à choisir"></div>
+    <button id="tresors" aria-label="Trésors trouvés"><svg viewBox="0 0 100 100"><path d="M10 46q0-26 24-26h32q24 0 24 26zM10 54h30v12h20V54h30v30H10z"/><path class="j" d="M44 46h12v16H44z"/></svg><b>0</b></button>
     <button id="son" aria-label="Couper le son"><svg viewBox="0 0 100 100"><path d="M10 36h20l26-22v72L30 64H10z"/><path class="o" d="M68 34q14 16 0 32"/><path class="o p" d="M80 22q26 28 0 56"/><path class="x" d="M14 88L88 14"/></svg></button>
   </div>
+  <p id="consigne"></p>
   <div id="engins">
     <button data-v="pelle" aria-label="Pelleteuse"><img data-pic="pelle" alt=""></button>
     <button data-v="camion" aria-label="Camion"><img data-pic="camion" alt=""><span id="jauge"></span></button>
@@ -59,13 +62,20 @@
 
 <div id="menu"><div></div><button id="ferme" aria-label="Fermer"><svg viewBox="0 0 100 100"><path d="M24 24l52 52M76 24L24 76"/></svg></button></div>
 
+<div id="album"><div></div></div>
+
 <div id="accueil">
   <h1>Petit Chantier</h1>
   <button id="jouer" aria-label="Jouer"><svg viewBox="0 0 100 100"><path d="M34 22L80 50 34 78z"/></svg></button>
+  <div id="iles">
+    <button data-ile="verte" aria-label="Île verte"><svg viewBox="0 0 100 70"><path style="fill:#3f8ea3" d="M0 50h100v20H0z"/><path style="fill:#7b9148" d="M8 54q42-34 84 0z"/><path style="fill:#5b4632" d="M46 28h6v18h-6z"/><circle style="fill:#4f7a35" cx="49" cy="20" r="15"/></svg></button>
+    <button data-ile="neige" aria-label="Île de neige"><svg viewBox="0 0 100 70"><path style="fill:#3f7389" d="M0 50h100v20H0z"/><path style="fill:#e8f0f5" d="M8 54q42-34 84 0z"/><path style="fill:#35563a" d="M49 4l16 22H33zM49 18l20 26H29z"/><path style="fill:#fff" d="M49 4l8 11H41z"/></svg></button>
+    <button data-ile="desert" aria-label="Île du désert"><svg viewBox="0 0 100 70"><path style="fill:#3f8ea3" d="M0 50h100v20H0z"/><path style="fill:#d9a95f" d="M8 54q42-34 84 0z"/><path style="fill:#5d7a45" d="M45 8q5-6 10 0v36H45zM28 18h7v9h10v7H32q-4 0-4-4zM72 12h-7v11H55v7h13q4 0 4-4z"/></svg></button>
+  </div>
   <p id="attente">Je prépare le chantier…</p>
   <div id="panne">Le jeu n'a pas pu démarrer sur cet appareil.<div id="detail"></div></div>
-  <button id="neuf">Parents : appui long pour tout recommencer</button>
-  <small id="version">version 13</small>
+  <button id="neuf">Parents : appui long pour recommencer cette île</button>
+  <small id="version">version 14</small>
 </div>
 <script src="jeu.js"></script>
 </body>
